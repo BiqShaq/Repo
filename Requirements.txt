@@ -7,4 +7,4 @@ matplotlib
 openpyxl
 
 
-Enjoy! If you have any feedback or suggestions, we would love to know.
+Enjoy! If you have any feedback or suggestions to offer, we would love to know.
