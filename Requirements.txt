@@ -1,0 +1,10 @@
+Hello! To run the script the following libraries must be installed:
+
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+
+
+Enjoy! If you have any feedback or suggestions, we would love to know.
